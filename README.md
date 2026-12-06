@@ -22,5 +22,4 @@ Se muestran los datos de cada computadora y mensajes que indican si la operació
 
 ![Captura 2](captura_2.png)
 
-## Archivo principal
-`main.cpp`
+
